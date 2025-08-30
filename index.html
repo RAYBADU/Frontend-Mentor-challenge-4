@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUBSCRIBE PAGE | FRONTEND MENTOR</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- Card -->
+    <div class="card" id="card">
+      <div class="left">
+        <p class="topic">Stay Updated !</p>
+        <p class="sub-text">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+        <!-- List -->
+        <p class="list">
+          <img src="icon-list.svg" alt="icon-list" class="icon-svg" />Product
+          discovery and building what matters
+        </p>
+
+        <p class="list">
+          <img src="icon-list.svg" alt="icon-list" class="icon-svg" />Measuring
+          to ensure updates are a success
+        </p>
+
+        <p class="list">
+          <img src="icon-list.svg" alt="icon-list" class="icon-svg" />And much
+          more !
+        </p>
+        <!-- input form -->
+        <div class="form">
+          <label for="email">Email address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="email@company.com"
+          />
+          <button class="subscribe-btn" id="sub-btn">
+            Subscribe to monthly newsletter
+          </button>
+        </div>
+      </div>
+
+      <!-- Right div starts from here -->
+      <div class="right">
+        <img
+          src="illustration-sign-up-desktop.svg"
+          width="300px"
+          class="sign-up-desktop"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <!-- Menu when the subscribe button is clicked -->
+    <div class="menu" id="menu">
+      <img src="icon-list.svg" alt="" class="menu-svg" />
+      <p class="menu-topic">
+        Thanks for <br />
+        subscribing!
+      </p>
+      <p class="sub-menu-text">
+        A confirmation message has been sent to
+        <span>raymondafrani00@gmail.com </span><br />
+        Please open it and click the button inside to confirm your subscription
+      </p>
+      <button type="submit" class="dismiss-btn" id="dismiss-btn">
+        Dismiss Message
+      </button>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,193 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: roboto;
+}
+body {
+  background: hsl(235, 18%, 26%);
+}
+.card {
+  border: 2px solid white;
+  width: 750px;
+  height: 520px;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  box-shadow: 2px 1px 2px rgb(0, 0, 0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.right {
+  width: 300px;
+  height: 450px;
+  border-radius: 20px;
+}
+.sign-up-desktop {
+  border-radius: 20px;
+}
+.left {
+  width: 400px;
+  height: 450px;
+}
+
+.topic {
+  font-size: clamp(20px, 3rem, 30px);
+  font-weight: 700;
+  color: hsl(234, 29%, 20%);
+}
+.sub-text {
+  font-size: clamp(16px, 1rem, 20px);
+  color: hsl(235, 18%, 26%);
+  margin-top: 2rem;
+}
+.list {
+  margin-top: 1.2rem;
+  margin-right: 1rem;
+  color: hsl(235, 18%, 26%);
+}
+.icon-svg {
+  margin-right: 10px;
+}
+.form {
+  margin-top: 2rem;
+}
+label {
+  color: hsl(234, 29%, 20%);
+  font-weight: bold;
+}
+input {
+  padding: 20px 70px;
+  margin-right: 5px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.subscribe-btn {
+  background-color: hsl(234, 29%, 20%);
+  margin-top: 2rem;
+  padding: 15px 70px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}
+.subscribe-btn:hover {
+  background-color: hsl(4, 100%, 67%);
+}
+.menu {
+  border: 2px solid white;
+  width: 350px;
+  height: 390px;
+  border-radius: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  box-shadow: 2px 1px 2px rgb(0, 0, 0);
+  display: none;
+}
+.menu-svg {
+  width: 40px;
+  margin: 2rem;
+}
+.menu-topic {
+  font-size: clamp(20px, 3rem, 30px);
+  font-weight: 700;
+  color: hsl(234, 29%, 20%);
+  margin-left: 2rem;
+}
+.sub-menu-text {
+  margin-left: 2rem;
+  margin-top: 1rem;
+}
+.dismiss-btn {
+  background-color: hsl(234, 29%, 20%);
+  margin-top: 2rem;
+  padding: 15px 70px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  border: none;
+  margin-left: 3rem;
+}
+.dismiss-btn:hover {
+  background-color: hsl(4, 100%, 67%);
+}
+span {
+  color: hsl(234, 29%, 20%);
+  font-weight: bold;
+}
+
+/* Media queries devices for 768px and below */
+@media (max-width: 786px) {
+  .card {
+    border: 2px solid white;
+    width: 700px;
+    height: 520px;
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    box-shadow: 2px 1px 2px rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .right {
+    width: 320px;
+    height: 450px;
+    border-radius: 20px;
+  }
+  .left {
+    width: 400px;
+    height: 450px;
+    padding-left: 1rem;
+  }
+}
+@media (min-width: 320px) and (max-width: 730px) {
+  .card {
+    width: 400px;
+    height: 790px;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 0.5rem;
+  }
+  .sign-up-desktop {
+    border-radius: 20px;
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+  }
+  .right {
+    width: 400px;
+    height: 350px;
+  }
+  .form {
+    margin-left: 1rem;
+  }
+  .topic {
+    font-size: clamp(20px, 3rem, 30px);
+    font-weight: 700;
+    color: hsl(234, 29%, 20%);
+    margin-left: 1rem;
+  }
+  .sub-text {
+    font-size: clamp(16px, 1rem, 20px);
+    color: hsl(235, 18%, 26%);
+    margin-top: 2rem;
+    margin-left: 1rem;
+  }
+  .list {
+    margin-top: 1.2rem;
+    margin-right: 1rem;
+    color: hsl(235, 18%, 26%);
+    margin-left: 1rem;
+  }
+}
